@@ -28,21 +28,22 @@ CSS = """
 body{margin:0;font:17px/1.55 var(--lw-font);overflow-x:clip}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.06;text-wrap:balance}
-h1{font-size:clamp(36px,5.2vw,58px)}
+h1{font-size:clamp(36px,5.2vw,58px);letter-spacing:-.045em}
 h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:18px}
 .wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,16px)}
 .top{padding-block:clamp(44px,6vw,88px) 32px}
-.lw-mark{color:var(--lw-mute);margin-bottom:28px}
+.lw-mark{margin-bottom:28px}
 .wins{margin-top:18px;display:grid;gap:6px;color:var(--lw-mute);font-size:19px;max-width:62ch;padding:0;list-style:none}
 section{padding-block:clamp(28px,4vw,48px)}
 .scores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.card{background:var(--lw-card);border-radius:20px;box-shadow:var(--lw-shadow);padding:22px}
+.card{background:linear-gradient(180deg,#fff 0%,#fcfcfc 100%);border-radius:20px;box-shadow:var(--lw-shadow);padding:22px}
 .score .n{display:flex;align-items:baseline;gap:10px;margin-top:10px}
-.score b{font-size:48px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.score b{font-size:52px;font-weight:600;letter-spacing:-.05em;line-height:1}
 .score s{color:var(--lw-faint);text-decoration:none;font-size:17px}
 .score s::after{content:" before"}
 .score .bar{height:6px;border-radius:9px;background:var(--lw-line);margin-top:16px;overflow:hidden}
 .score .bar i{display:block;height:100%;background:var(--lw-ink);border-radius:9px}
+.score span{color:var(--lw-mute)}
 .rows{padding:6px 22px}
 .row{display:grid;grid-template-columns:180px minmax(0,1fr);gap:8px 24px;padding-block:14px;border-top:1px solid var(--lw-line)}
 .row:first-child{border-top:0}
@@ -65,7 +66,7 @@ def page(d):
     site = e(d.get("site", "your site"))
     out = [f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
            f'<title>Launch ready: {site}</title><style>LOGIAWEB_STYLE{CSS}</style></head><body>',
-           f'<header class="wrap top"><p class="lw-mark">Logiaweb</p><h1>{site} is ready to <em>launch</em></h1>']
+           f'<header class="wrap top"><p class="lw-mark">/ launch report</p><h1>{site} is ready to <em>launch</em></h1>']
     if d.get("wins"):
         out.append('<ul class="wins">' + "".join(f"<li>{e(w)}</li>" for w in d["wins"]) + "</ul>")
     out.append("</header><main class=\"wrap\">")
