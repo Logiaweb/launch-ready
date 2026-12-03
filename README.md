@@ -21,3 +21,7 @@ Copy this folder into your project's `.claude/skills/` folder (or `~/.claude/ski
 ## Credits
 
 The mobile pass builds on MIT-licensed work, see `NOTICES.md`.
+
+## Report page
+
+The final report is also a one-page HTML report in the Logiaweb look (`scripts/report.py`). Fonts: Inter Tight and Instrument Serif, both under the SIL Open Font License (`assets/OFL-*.txt`).
