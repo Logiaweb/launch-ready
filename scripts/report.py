@@ -32,7 +32,7 @@ h1{font-size:clamp(36px,5.2vw,58px);letter-spacing:-.045em}
 h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:18px}
 .wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,16px)}
 .top{padding-block:clamp(44px,6vw,88px) 32px}
-.lw-mark{margin-bottom:28px}
+.lw-logo{margin-bottom:36px}
 .wins{margin-top:18px;display:grid;gap:6px;color:var(--lw-mute);font-size:19px;max-width:62ch;padding:0;list-style:none}
 section{padding-block:clamp(28px,4vw,48px)}
 .scores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -66,7 +66,7 @@ def page(d):
     site = e(d.get("site", "your site"))
     out = [f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
            f'<title>Launch ready: {site}</title><style>LOGIAWEB_STYLE{CSS}</style></head><body>',
-           f'<header class="wrap top"><p class="lw-mark">/ launch report</p><h1>{site} is ready to <em>launch</em></h1>']
+           f'<header class="wrap top"><a class="lw-logo" href="https://logiaweb.net" target="_blank" rel="noopener">LOGIAWEB_LOGO</a><h1>{site} is ready to <em>launch</em></h1>']
     if d.get("wins"):
         out.append('<ul class="wins">' + "".join(f"<li>{e(w)}</li>" for w in d["wins"]) + "</ul>")
     out.append("</header><main class=\"wrap\">")

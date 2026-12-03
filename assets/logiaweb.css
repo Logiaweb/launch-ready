@@ -1,6 +1,6 @@
 /* Logiaweb brand, applied like adrien-ninet.com/partners: Inter Tight, #f5f5f5 ground, white cards with a
    hairline and a soft shadow, #151313 ink, warm greys, monospace for small labels. Orange (#F54E00) only for
-   the main button and one highlight per page (5%). Light only. */
+   the main button and one highlight per page (5%). The real Logiaweb logo at the top and in the footer. Light only. */
 @font-face{font-family:"Inter Tight";src:url("LW_FONT_SRC") format("woff2");font-weight:100 900;font-display:swap}
 :root{
   color-scheme:light;
@@ -30,7 +30,10 @@ body{font-family:var(--lw-font);background:var(--lw-bg);color:var(--lw-ink);-web
 .lw-ghost:focus-visible{outline:2px solid var(--lw-ink);outline-offset:2px}
 /* Wordmark at the top, signature at the bottom */
 .lw-mark{display:inline-block;font:14px/1 var(--lw-mono);color:var(--lw-faint);text-decoration:none}
-.lw-foot{max-width:1180px;margin:0 auto;padding:40px max(5vw,16px) 36px;font:13px/1.5 var(--lw-mono);color:var(--lw-faint);text-align:center}
-.lw-foot a{color:var(--lw-mute);text-decoration:none;border-bottom:1px solid var(--lw-line);padding-bottom:1px}
-.lw-foot a:hover{color:var(--lw-ink);border-color:var(--lw-ink)}
+.lw-logo{display:inline-flex;text-decoration:none}
+.lw-logo .lw-logo-svg{height:26px;width:auto;display:block}
+.lw-foot{max-width:1180px;margin:0 auto;padding:40px max(5vw,16px) 36px;display:flex;justify-content:center}
+.lw-foot a{display:inline-flex;align-items:center;gap:8px;font:13px/1 var(--lw-mono);color:var(--lw-faint);text-decoration:none;opacity:.75;transition:opacity .15s}
+.lw-foot a:hover{opacity:1}
+.lw-foot .lw-logo-svg{height:15px;width:auto;display:block}
 @media(prefers-reduced-motion:reduce){.lw-cta{transition:none}}
