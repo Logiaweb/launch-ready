@@ -2,7 +2,7 @@
 
 Measure one last time: production build, the same Lighthouse command as pass 0 with `--output-path=./.launch-ready/after.json`.
 
-Then make the report page. Write the same content as JSON to `.launch-ready/report.json` (fields: `site`, `wins`, `scores` as `{name, before, after}`, `fixed` as `[area, line]`, `needs_you` as `[what, where, what I need]`, `phone`), and in the same command build the page:
+Then make the report page. Write the same content as JSON to `.launch-ready/report.json` (fields: `site`, `wins`, `scores` as `{name, before, after}`, `fixed` as `[area, line]`, `needs_you` as `[what, where, what I need, steps]` (steps: 3 to 7 short click-by-click steps with exact button names and full https:// addresses, shown in a collapsible panel; never a secret key), `phone`), and in the same command build the page:
 
 `python3 .claude/skills/launch-ready/scripts/report.py .launch-ready/report.json .launch-ready/report.html`
 
