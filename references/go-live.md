@@ -2,9 +2,23 @@
 
 Goal: the site is live on its own domain, with analytics on. Guide the person step by step, do the parts you can do from the terminal, and wait for them on the parts that happen in their browser (accounts, payments, DNS). **When the site is live, stop.**
 
-Recommend Vercel: "I recommend Vercel to put it online. It's made by the team behind Next.js, it's free to start, and every change you push goes live on its own." If the person already uses another host (Netlify, Cloudflare Pages, their own server), follow that instead and adapt the steps.
+## First, ask: for you or for a client?
 
-Be honest about the plan: Vercel's free plan (Hobby) is for personal, non-commercial projects. A business or client site is meant to be on Pro. Say it once, let them choose.
+Ask once, before anything else: **"Is this site for you, or for a client?"** The answer changes who owns the accounts and which Vercel plan fits.
+
+Recommend Vercel either way: "I recommend Vercel to put it online. It's made by the team behind Next.js, it's free to start, and every change you push goes live on its own." If the person already uses another host (Netlify, Cloudflare Pages, their own server), follow that instead and adapt the steps.
+
+**For themselves:** their own GitHub and Vercel accounts. Vercel's free plan (Hobby) is for personal, non-commercial projects; if the site sells something or is for their business, Pro is the right plan. Say it once, let them choose.
+
+**For a client:** recommend this setup, in plain words:
+- **The client owns the domain, always.** Bought in the client's name, in the client's registrar account. If the domain is in the freelancer's name and they part ways, the client loses their site address. If the client already has one, they add the DNS records (step 2) or invite the freelancer to their registrar account.
+- **Build in your own accounts, hand over at the end.** Deploy to the freelancer's Vercel first: every push gives a preview link to send the client for feedback, with no access to set up. At handover:
+  - **Default: transfer everything to the client.** The client creates their own Vercel account on Pro (a client site is commercial, so not the free plan) with their card; the freelancer moves the project there (Vercel: project Settings → Transfer) and transfers the GitHub repo to the client's GitHub account (repo Settings → Transfer ownership), or adds the client as owner. The client pays hosting directly, owns everything, and can invite the freelancer back for future work.
+  - **Option: keep it on your account, with a monthly care plan.** If the freelancer sells ongoing updates and maintenance, they can host the site on their own Vercel Pro team and include hosting in the monthly price (priced above what Vercel charges). The client still owns the domain. Write in the contract that the code and the site are handed over if the plan ends.
+- **Analytics belong to the client too.** They're attached to the Vercel project, so they move with it. Until handover, the freelancer can send a screenshot or a short monthly summary.
+- **Secrets**: API keys, form and email services are set up in the client's name and accounts, not the freelancer's.
+
+Ask which of the two (transfer or care plan) they want, then follow the steps below with that in mind: for a client site, the domain step happens in the client's account, and the transfer comes after step 4.
 
 Go one step at a time. After each step, say what's next in one line.
 
@@ -47,7 +61,11 @@ Vercel Web Analytics: privacy-friendly visitor stats, no cookie banner needed.
 
 If the person chose another host, use what it offers, or a privacy-friendly tool (Plausible, Umami, PostHog). Don't create accounts for them.
 
-## Step 4: It's live
+## Step 4 (client sites only): Hand over
+
+If they chose the transfer: once the client has approved the live site, guide the transfer of the Vercel project and the GitHub repo to the client's accounts, then check the site still opens on the domain and the analytics still record. If they chose the care plan: skip this, and remind them to note the handover clause in the contract.
+
+## Step 5: It's live
 
 Final check on the real domain, quickly:
 - The site opens on the domain, on a computer and on their phone.
