@@ -32,9 +32,6 @@ Biggest wins: <2-3 lines, e.g. "Images went from 14 MB to 1.2 MB", "Removed 2 te
 1. <what> - <where> - <what I need from you>
 2. ...
 
-## Before you go live
-- [ ] <only the relevant items from the launch checklist>
-
 ## Check on your phone
 - [ ] <the short list from the mobile pass>
 ```
@@ -42,4 +39,4 @@ Biggest wins: <2-3 lines, e.g. "Images went from 14 MB to 1.2 MB", "Removed 2 te
 Rules:
 - Real numbers only. If Lighthouse didn't run, drop the scores table and say so.
 - "Needs you" is the most important part: everything fake, missing or undecided, with the file and section. If it's empty, say "Nothing: it's ready."
-- End with one line on what to run next time: "After big changes, run launch-ready again (or just the pass you need: 'launch-ready mobile', 'launch-ready speed')."
+- End with one line: "Next: let's put it online. I recommend Vercel." Then go straight to pass 11 (`references/go-live.md`), unless the site is already live.

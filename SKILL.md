@@ -1,6 +1,6 @@
 ---
 name: launch-ready
-description: Gets a finished website ready to go live. Saves a version first, then runs one pass at a time - clean the workspace, hunt placeholders (fake quotes, sample prices, dead links), make it feel native on phones, speed it up, SEO, a link-preview image, GEO (being found and quoted by ChatGPT, Claude and Perplexity), accessibility and launch basics - and ends with a report of what was fixed, the before/after scores, and what only the owner can do. Use when someone says their site is done, wants to launch, publish or put it online, asks for an SEO, GEO, performance, speed, mobile or responsive check, wants an Open Graph / share image, or asks to clean up the project before shipping. Works on Next.js, Astro, Vite/React, SvelteKit and plain HTML sites.
+description: Gets a finished website ready to go live. Saves a version first, then runs one pass at a time - clean the workspace, hunt placeholders (fake quotes, sample prices, dead links), make it feel native on phones, speed it up, SEO, a link-preview image, GEO (being found and quoted by ChatGPT, Claude and Perplexity), accessibility and launch basics - then a report of what was fixed, the before/after scores and what only the owner can do, and finally walks them to a live site on Vercel with analytics on, and stops once it's live. Use when someone says their site is done, wants to launch, publish or put it online, asks for an SEO, GEO, performance, speed, mobile or responsive check, wants an Open Graph / share image, or asks to clean up the project before shipping. Works on Next.js, Astro, Vite/React, SvelteKit and plain HTML sites.
 ---
 
 # Launch ready
@@ -33,8 +33,9 @@ The person running it is usually a designer, not a developer. Talk in plain Engl
 | 8 | Accessibility | `references/accessibility.md` |
 | 9 | Launch basics | `references/launch.md` |
 | 10 | Report | `references/report.md` |
+| 11 | Go live (Vercel, domain, analytics) | `references/go-live.md` |
 
-If the person asks for only one thing ("just do SEO", "check mobile"), run pass 0, then only that pass, then a short report.
+If the person asks for only one thing ("just do SEO", "check mobile"), run pass 0, then only that pass, then a short report. If the site is already live, skip pass 11.
 
 ## Pass 0: save, scan, measure
 
@@ -67,3 +68,4 @@ If the person asks for only one thing ("just do SEO", "check mobile"), run pass 
 - The build passes and the console is free of errors.
 - Every pass is committed on its own.
 - The report (pass 10) is shown, with the before/after scores and the "Needs you" list.
+- The site is live on its domain with analytics on (pass 11). **Then stop**: no new audits or suggestions after "Your site is live".
