@@ -28,7 +28,7 @@ CSS = """
 body{margin:0;font:17px/1.55 var(--lw-font);overflow-x:clip}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.06;text-wrap:balance}
-h1{font-size:clamp(36px,5.2vw,58px);letter-spacing:-.045em}
+h1{font-size:clamp(36px,5.2vw,58px);letter-spacing:-.045em;overflow-wrap:anywhere}
 h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:18px}
 .wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,16px)}
 .top{padding-block:clamp(44px,6vw,88px) 32px}
